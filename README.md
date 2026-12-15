@@ -1,4 +1,5 @@
-!\[.NET CI](https://github.com)
+![.NET CI](https://github.com)
+
 
 
 
