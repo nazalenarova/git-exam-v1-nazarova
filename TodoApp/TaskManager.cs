@@ -21,5 +21,12 @@ public class TaskManager
         _tasks.Add(new TaskItem { Id = _nextId++, Title = title, Done = false, Priority = priority });
     }
 
+    public void MarkDone(int id)
+    {
+        var task = _tasks.FirstOrDefault(t => t.Id == id)
+            ?? throw new ArgumentException($"Task with id {id} not found");
+        task.Done = true;
+    }
+
     public IReadOnlyList<TaskItem> GetTasks() => _tasks;
 }
